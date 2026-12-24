@@ -68,3 +68,6 @@ Testing/
 .cache/
 
 arduino_secrets.h
+
+# VS Code Settings
+.vscode/settings.json
